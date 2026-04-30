@@ -73,10 +73,10 @@ form.addEventListener('submit', (evento) => {
         id_equipo: document.getElementById('equipoId').value,
         correo_responsable: emailInput.value,
         fecha_registro: new Date().toLocaleString(), // Fecha y hora actual
-        foto_base64: imgPreview.src // Guardamos la imagen como texto largo (Base64)
+        foto_base64: imgPreview.src // Guardamos la imagen como texto largo 
     };
 
-    // PERSISTENCIA: Mandamos el objeto a la DB local
+    // PERSISTENCIA, Mandamos el objeto a la DB local
     guardarEnDB(datosRecopilados);
 
     // Feedback visual con Toastify
